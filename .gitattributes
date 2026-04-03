@@ -1,0 +1,10 @@
+# 统一所有文本文件的换行符：仓库存储为 LF，检出时自动适配本地系统
+* text=auto eol=lf
+
+# 明确指定二进制文件不处理换行符
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.ttf binary
